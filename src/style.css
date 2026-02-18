@@ -1,5 +1,46 @@
 @import "bootstrap/dist/css/bootstrap.min.css";
 
 body{
+    background: green;
+}
+
+.cardContent {
     background: white;
+    width: 300px;
+    height: 430px;
+    border-radius: 15px;
+    margin: 40px auto;
+    align-items: center;
+    position: relative;
+    
+}
+
+
+
+#number {
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  left: 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 150px;
+  font-family: Arial, serif;
+}
+
+#upperSymbol{
+  position: absolute;
+  top: 12px;
+  left: 20px;
+  font-size: 90px;
+}
+
+#lowerSymbol{
+  position: absolute;
+  bottom: 12px;
+  right: 20px;
+  font-size: 90px;
+  transform: rotate(180deg);
 }
